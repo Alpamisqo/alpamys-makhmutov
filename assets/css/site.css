@@ -290,7 +290,7 @@ html.intro-on .k-layer { transform: scale(1.5) rotate(-6deg); }
 /* Main photo: cut-out figure standing in the karauy, no frame */
 .k-figure {
   position: absolute; z-index: 1; margin: 0; pointer-events: none;
-  right: clamp(0px, 2vw, 40px); bottom: 0;
+  right: clamp(0px, 2vw, 40px); bottom: -7%;
   height: min(86%, 790px); aspect-ratio: 889 / 1285;
 }
 .k-figure-glow {
@@ -687,7 +687,7 @@ html.intro-on .k-layer { transform: scale(1.5) rotate(-6deg); }
   /* narrow screens: the figure stands under the shanaraq, text below */
   .karauy { padding-top: 60svh; }
   .k-copy { max-width: none; }
-  .k-figure { top: 15svh; bottom: auto; right: -3%; height: 46svh; }
+  .k-figure { top: 19svh; bottom: auto; right: -3%; height: 46svh; }
   .t-open { top: 20%; left: -40%; }
   .t-school { top: 44%; left: -42%; }
   .t-focus { display: none; }
