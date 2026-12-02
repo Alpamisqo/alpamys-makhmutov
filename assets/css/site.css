@@ -161,7 +161,7 @@ html.intro-on .intro { display: block; }
 .intro-orn { width: min(640px, 82vw); height: auto; margin-top: clamp(18px, 2.6vw, 34px); color: var(--accent); clip-path: inset(0 calc(100% - var(--p, 0) * 100%) 0 0); transition: clip-path .25s linear; }
 .intro-foot {
   position: absolute; z-index: 3; left: var(--gut); right: var(--gut); bottom: 26px;
-  display: flex; justify-content: space-between; gap: 12px;
+  display: flex; justify-content: center; gap: 12px;
   font: 500 12px/1 var(--mono); letter-spacing: .2em; text-transform: uppercase; color: rgba(255, 255, 255, .7);
 }
 .intro-count { color: var(--accent); }
@@ -698,8 +698,8 @@ html.intro-on .k-layer { transform: scale(1.5) rotate(-6deg); }
   .reel { grid-template-columns: 1fr; grid-auto-rows: auto; }
   .reel .clip { grid-column: auto !important; grid-row: auto !important; aspect-ratio: 16 / 10; }
   .r-cornell, .r-stage, .r-walk { aspect-ratio: 9 / 13 !important; }
-  .intro-foot span:first-child, .intro-foot span:last-child { display: none; }
-  .intro-foot { justify-content: center; }
+
+
   /* Phones: the ceiling becomes a dome over the top of the screen so the whole shanaraq ring fits. */
   .karauy { padding-top: 47svh; }
   .k-ceiling { bottom: auto; height: 60svh; -webkit-mask-image: linear-gradient(180deg, #000 62%, transparent); mask-image: linear-gradient(180deg, #000 62%, transparent); }
