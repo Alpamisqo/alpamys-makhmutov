@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alpamys Makhmutov | Founder from Karakalpakstan, Cornell Dyson '30</title>
+<meta name="description" content="Alpamys Makhmutov from Nukus, Karakalpakstan. Cornell Dyson freshman, quail farm founder, builder of an emergency alert device for deaf and mute citizens, and lifelong fisherman.">
+<meta name="theme-color" content="#050506">
+<meta property="og:title" content="Alpamys Makhmutov">
+<meta property="og:description" content="Founder from Nukus, Karakalpakstan. Cornell Dyson, Class of 2030.">
+<meta property="og:image" content="assets/img/profile.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050506'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-weight='900' font-size='34' text-anchor='middle' fill='%23ff4a1c'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..900&family=Geist:wght@300..800&family=Geist+Mono:wght@400;500;600&display=swap">
+<link rel="preload" as="image" href="assets/img/shanarak.webp" fetchpriority="high">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>
+  // Decide before first paint whether the intro plays, so the page never flashes.
+  (function () {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    document.documentElement.classList.add('js', reduce ? 'no-intro' : 'intro-on');
+  })();
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- Karakalpak "qos muyiz" (ram's horn) ornament tile, reused in the intro and dividers -->
+    <pattern id="qos" width="64" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 16H12M52 16H64" stroke="currentColor" stroke-width="2"/>
+      <path d="M32 5 41 16 32 27 23 16Z" fill="currentColor"/>
+      <path d="M23 16C15 16 11 10 15 7c3-2 6 1 4 4M23 16c-8 0-12 6-8 9 3 2 6-1 4-4M41 16c8 0 12-6 8-9-3-2-6 1-4 4M41 16c8 0 12 6 8 9 3 2 6-1 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+</svg>
+
+<!-- ============ INTRO: name first, then the story in fast full-screen frames ============ -->
+<div class="intro" id="intro">
+  <div class="intro-stage" aria-hidden="true">
+    <div class="intro-frames"></div>
+    <div class="intro-grade"></div>
+  </div>
+  <div class="intro-center" aria-hidden="true">
+    <p class="intro-kicker"><span>Qaraqalpaqstan</span><i></i><span>Nukus</span></p>
+    <div class="intro-name"><span>A</span><span>L</span><span>P</span><span>A</span><span>M</span><span>Y</span><span>S</span></div>
+    <p class="intro-sur">Makhmutov</p>
+    <svg class="intro-orn" viewBox="0 0 640 32" preserveAspectRatio="xMidYMid meet"><rect width="640" height="32" fill="url(#qos)"/></svg>
+  </div>
+  <div class="intro-foot" aria-hidden="true">
+    <span>Founder</span><span class="intro-count">00</span><span>Cornell '30</span>
+  </div>
+  <button class="intro-skip" type="button">Skip intro</button>
+</div>
+<canvas class="flock" aria-hidden="true"></canvas>
+<div class="aura" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a class="brand" href="#top">Alpamys Makhmutov</a>
+  <nav class="nav-links" aria-label="Primary">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#ventures">Ventures</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#stories">Stories</a></li>
+      <li><a href="#recognition">Recognition</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="nav-end">
+    <a class="btn btn-sm btn-light" href="Resume.pdf" target="_blank" rel="noopener">Resume</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu">
+      <span class="sr-only">Menu</span><span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#about">About</a>
+    <a href="#ventures">Ventures</a>
+    <a href="#experience">Experience</a>
+    <a href="#stories">Stories</a>
+    <a href="#recognition">Recognition</a>
+    <a href="#contact">Contact</a>
+    <a href="Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO: inside the karauy, shanaraq overhead ============ -->
+<section class="karauy" id="top" aria-labelledby="hero-title">
+  <div class="k-ceiling" aria-hidden="true">
+    <div class="k-layer">
+      <div class="k-par">
+        <img src="assets/img/shanarak.webp" width="1280" height="853" alt="" fetchpriority="high" decoding="async">
+        <div class="k-pin">
+          <i class="k-pin-dot"></i><i class="k-pin-line"></i>
+          <span class="k-pin-tag">Shańaraq <em>· crown of the Karakalpak karauy</em></span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="k-shade" aria-hidden="true"></div>
+  <div class="k-beam" aria-hidden="true"></div>
+  <canvas class="k-dust" aria-hidden="true"></canvas>
+
+  <div class="k-inner wrap">
+    <div class="k-copy">
+      <p class="eyebrow k-in" style="--d:0"><span class="pulse" aria-hidden="true"></span>Nukus, Qaraqalpaqstan <span class="arrow" aria-hidden="true">→</span> Ithaca, NY</p>
+      <h1 class="hero-title" id="hero-title">
+        <span class="hello k-in" style="--d:1">Hello, I'm</span>
+        <span class="giant"><span class="giant-in">Alpamys</span></span>
+        <span class="surname k-in" style="--d:3">Makhmutov</span>
+      </h1>
+      <p class="role-line k-in" style="--d:4"><span>Founder</span><span>Fisherman</span><span>Cornell Dyson '30</span></p>
+      <p class="lead k-in" style="--d:5">I build things back home in Karakalpakstan: a quail farm that supplies four districts, clean water for 165 public schools, and an emergency alert device for deaf and mute citizens.</p>
+      <div class="cta-row k-in" style="--d:6">
+        <a class="btn btn-accent" href="#ventures">Explore my work <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+
+    <div class="k-side">
+      <figure class="k-portrait k-in" style="--d:4">
+        <div class="k-portrait-frame">
+          <img src="assets/img/sm/profile.jpg" width="1200" height="1600" alt="Alpamys Makhmutov in a dark suit, standing in a stone archway">
+          <span class="k-status"><i aria-hidden="true"></i>Open to internships</span>
+        </div>
+        <figcaption>Freshman · Cornell Dyson</figcaption>
+      </figure>
+      <p class="k-focus k-in" style="--d:6"><span>Focus</span>Agtech startups · Management consulting</p>
+    </div>
+  </div>
+
+  <a class="scroll-cue" href="#about"><span>Scroll</span><i aria-hidden="true"></i></a>
+
+  <div class="kerege" aria-hidden="true">
+    <svg width="100%" height="100%" preserveAspectRatio="none">
+      <defs>
+        <pattern id="kerege-lattice" width="64" height="64" patternUnits="userSpaceOnUse">
+          <path d="M-4 -4 L68 68 M68 -4 L-4 68" stroke="#7a1c10" stroke-width="5" stroke-linecap="round"/>
+          <path d="M-4 -4 L68 68 M68 -4 L-4 68" stroke="#ff4a1c" stroke-width="1" opacity=".55"/>
+          <circle cx="32" cy="32" r="3" fill="#f2f2f0" opacity=".7"/>
+          <circle cx="0" cy="0" r="3" fill="#f2f2f0" opacity=".7"/><circle cx="64" cy="0" r="3" fill="#f2f2f0" opacity=".7"/>
+          <circle cx="0" cy="64" r="3" fill="#f2f2f0" opacity=".7"/><circle cx="64" cy="64" r="3" fill="#f2f2f0" opacity=".7"/>
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#kerege-lattice)"/>
+    </svg>
+  </div>
+</section>
+
+<!-- Ornament band carrying the headline numbers -->
+<div class="band">
+  <div class="orn-line" aria-hidden="true"></div>
+  <div class="wrap">
+    <dl class="ticker">
+      <div data-reveal><dd><span data-count="165">165</span></dd><dt>public schools given clean water</dt></div>
+      <div data-reveal><dd>$<span data-count="120">120</span>K</dd><dt>water-filter project pitched &amp; led</dt></div>
+      <div data-reveal><dd><span data-count="2600" data-sep>2,600</span></dd><dt>quail per hatching cycle</dt></div>
+      <div data-reveal><dd>$<span data-count="32">32</span>K</dd><dt>angel funding for Umid-Shaqirig'i</dt></div>
+      <div data-reveal><dd><span data-count="250">250</span></dd><dt>LCOY delegates from 11 regions</dt></div>
+      <div data-reveal><dd><span data-count="10.6" data-dec="1">10.6</span>K</dd><dt>Instagram followers</dt></div>
+    </dl>
+  </div>
+  <div class="orn-line" aria-hidden="true"></div>
+</div>
+
+<!-- ============ 01 ABOUT ============ -->
+<section class="sec about" id="about" aria-labelledby="about-title">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="kicker"><span>01</span> Background</p>
+      <h2 id="about-title">From Nukus to Ithaca.</h2>
+    </header>
+
+    <div class="about-grid">
+      <div class="about-copy">
+        <p class="big" data-reveal>I grew up in Nukus, the capital of the Republic of Karakalpakstan in Uzbekistan. Today I'm a freshman at Cornell's Dyson School of Applied Economics and Management, concentrating in Entrepreneurship, on a full ride.</p>
+        <p data-reveal>Before Cornell, I was already building: a quail farm I founded and still own, a nonprofit that put water filters in 165 public schools, a startup making an alert device with Uzbekistan's Ministry of Emergency Situations, and LCOY Uzbekistan, a national youth conference.</p>
+
+        <blockquote class="pull" data-reveal>
+          <p>“Today's world is full of opportunities at every turn, but it's up to you to make the most of them or let them slip by.”</p>
+          <footer>On receiving the Umid Uchqini National Youth Medal</footer>
+        </blockquote>
+
+        <div class="edu" data-reveal>
+          <p class="mini-label">Education</p>
+          <article class="edu-row">
+            <div>
+              <h3>Cornell University, Dyson School of Applied Economics and Management</h3>
+              <p>B.S. Applied Economics and Management · Concentration: Entrepreneurship</p>
+            </div>
+            <p class="edu-meta">Ithaca, NY<br><b>Expected May 2030</b></p>
+          </article>
+          <article class="edu-row">
+            <div>
+              <h3>Nukus Presidential School</h3>
+              <p>GPA 5.0 / 5.0 · SAT 1550 (Math 790, Reading &amp; Writing 760)</p>
+            </div>
+            <p class="edu-meta">Nukus, Uzbekistan<br><b>Graduated May 2026</b></p>
+          </article>
+        </div>
+      </div>
+
+      <aside class="about-side" data-reveal>
+        <figure class="about-photo">
+          <img src="assets/img/fun5.jpg" width="974" height="1280" loading="lazy" alt="Alpamys in a green jacket and blue tie, framed by a red Karakalpak ornament border">
+          <figcaption>Nukus, Qaraqalpaqstan</figcaption>
+        </figure>
+        <dl class="facts">
+          <div><dt>GPA</dt><dd>5.0<small>/5</small></dd></div>
+          <div><dt>SAT</dt><dd>1550</dd></div>
+          <div><dt>Languages</dt><dd>5</dd></div>
+          <div><dt>Class of</dt><dd>2030</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 02 VENTURES ============ -->
+<section class="sec ventures" id="ventures" aria-labelledby="ventures-title">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="kicker"><span>02</span> Flagship ventures</p>
+      <h2 id="ventures-title">Things I built from zero.</h2>
+      <p class="sec-sub">Each one started with a problem I could see from home, in Karakalpakstan.</p>
+    </header>
+
+    <!-- Quail -->
+    <article class="venture" data-reveal>
+      <div class="v-media">
+        <video class="loop-video" src="assets/video/quail4.mp4" poster="assets/img/sm/quail4-poster.jpg" width="464" height="848" muted loop playsinline preload="metadata" aria-label="Quail chicks under heat lamps in a brooder"></video>
+        <span class="v-live"><i aria-hidden="true"></i>Brooder · Nukus</span>
+      </div>
+      <div class="v-body">
+        <p class="v-tag"><span>01</span>Agriculture</p>
+        <h3>Nukus Bodene Quail Farm</h3>
+        <p class="v-role">Founder &amp; Owner <span>Oct 2024 to present · Nukus</span></p>
+        <p class="v-desc">A quail farm I run end to end, from the incubator to retail markets in four districts. I own the full profit and loss and a hatching cycle that repeats every 18 days, raising Texas and Japanese breeds.</p>
+        <dl class="v-stats">
+          <div><dd data-count="2600" data-sep>2,600</dd><dt>birds per hatching</dt></div>
+          <div><dd><span data-count="18">18</span>-day</dd><dt>hatching intervals</dt></div>
+          <div><dd><span data-count="90">90</span>%</dd><dt>hatching rate</dt></div>
+          <div><dd data-count="4">4</dd><dt>districts supplied weekly</dt></div>
+        </dl>
+        <ul class="v-points">
+          <li>Distribute eggs, meat and chicken products straight to retail markets every week</li>
+          <li>Designed and built multi-level cages with an automated water-drinking system</li>
+          <li>Repaired the incubator myself to keep hatching on schedule</li>
+        </ul>
+        <div class="v-strip">
+          <a href="assets/img/quail1.jpg" data-lightbox="Brooder lights warming newly hatched chicks"><img src="assets/img/sm/quail1.jpg" width="958" height="1280" loading="lazy" alt="Brooder lights warming newly hatched chicks"></a>
+          <a href="assets/img/quail2.jpg" data-lightbox="Multi-level quail cages"><img src="assets/img/sm/quail2.jpg" width="1280" height="713" loading="lazy" alt="Multi-level quail cages"></a>
+          <a href="assets/img/quail3.jpg" data-lightbox="Alpamys between the quail cages"><img src="assets/img/sm/quail3.jpg" width="1280" height="719" loading="lazy" alt="Alpamys between the quail cages"></a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Emergency device -->
+    <article class="venture flip" data-reveal>
+      <div class="v-media">
+        <video class="loop-video" src="assets/video/emergency3.mp4" poster="assets/img/sm/emergency3-poster.jpg" width="464" height="848" muted loop playsinline preload="metadata" aria-label="Assembling the wiring inside the alert device prototype"></video>
+        <span class="v-live"><i aria-hidden="true"></i>Prototype build</span>
+      </div>
+      <div class="v-body">
+        <p class="v-tag"><span>02</span>Hardware · Public safety</p>
+        <h3>Umid-Shaqirig'i</h3>
+        <p class="v-role">Founder &amp; Creator <span>Mar 2025 to present · Nukus</span></p>
+        <p class="v-desc">A crisis alert device for deaf and mute citizens, designed in partnership with Uzbekistan's Ministry of Emergency Situations. A built-in GSM and GPS module shares the user's location with first responders.</p>
+        <dl class="v-stats">
+          <div><dd>$<span data-count="32">32</span>K</dd><dt>raised from angel investors</dt></div>
+          <div><dd>GSM+GPS</dd><dt>location sent to responders</dt></div>
+          <div><dd>3D</dd><dt>printed MVP</dt></div>
+          <div><dd>Oct ’26</dd><dt>government testing begins</dt></div>
+        </dl>
+        <ul class="v-points">
+          <li>Partnered with the Ministry of Emergency Situations on the device design</li>
+          <li>3D-printed the MVP enclosure and integrated the GSM and GPS modules</li>
+          <li>Approved for government testing starting October 2026</li>
+        </ul>
+        <div class="v-strip two">
+          <a href="assets/img/emergency1.jpg" data-lightbox="Inside the prototype: board, GSM and GPS modules"><img src="assets/img/sm/emergency1.jpg" width="517" height="916" loading="lazy" alt="Inside the prototype: board, GSM and GPS modules"></a>
+          <a href="assets/img/emergency5.jpg" data-lightbox="The alert device with four colored buttons"><img src="assets/img/sm/emergency5.jpg" width="960" height="1280" loading="lazy" alt="The alert device with four colored buttons"></a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Water filters -->
+    <article class="venture" data-reveal>
+      <div class="v-media">
+        <video class="loop-video" src="assets/video/filter-clip.mp4" poster="assets/img/sm/filter-clip-poster.jpg" width="960" height="540" muted loop playsinline preload="metadata" aria-label="Water filtration equipment, then a classroom and the school building"></video>
+        <span class="v-live"><i aria-hidden="true"></i>Installed system</span>
+      </div>
+      <div class="v-body">
+        <p class="v-tag"><span>03</span>Public health · Nonprofit</p>
+        <h3>Water Filter Installation Non-Profit</h3>
+        <p class="v-role">Project Lead &amp; Initiator <span>Nov 2023 to Oct 2025 · Nukus</span></p>
+        <p class="v-desc">I pitched and led a $120,000 project that installed filters in 165 public schools, so every student in those schools has clean water without salt sediment.</p>
+        <dl class="v-stats">
+          <div><dd>$<span data-count="120">120</span>K</dd><dt>project budget</dt></div>
+          <div><dd data-count="165">165</dd><dt>public schools</dt></div>
+          <div><dd data-count="2">2</dd><dt>funders secured</dt></div>
+          <div><dd>Multi-year</dd><dt>rollout</dt></div>
+        </dl>
+        <ul class="v-points">
+          <li>Secured funding from the Zamin Foundation and the Ministry of Ecology</li>
+          <li>Managed budgeting and installation logistics across the rollout</li>
+          <li>Monitored how schools used the filters after installation</li>
+        </ul>
+        <div class="v-strip two">
+          <a href="assets/img/filter1.jpg" data-lightbox="Filtration system with blue tanks installed in a school"><img src="assets/img/sm/filter1.jpg" width="1280" height="598" loading="lazy" alt="Filtration system with blue tanks installed in a school"></a>
+          <a href="assets/img/still-school.jpg" data-lightbox="One of the schools in the program"><img src="assets/img/sm/still-school.jpg" width="1280" height="720" loading="lazy" alt="A school building with a welcome sign over the gate"></a>
+        </div>
+      </div>
+    </article>
+
+    <!-- Fisherman -->
+    <article class="venture flip fisher" data-reveal>
+      <div class="v-media">
+        <video class="loop-video" src="assets/video/hunt-fish.mp4" poster="assets/img/sm/hunt-fish-poster.jpg" width="960" height="540" muted loop playsinline preload="metadata" aria-label="Shooting on a dry lakeshore, casting a fishing rod, catches, and a tent by the water at dusk"></video>
+        <span class="v-live"><i aria-hidden="true"></i>Rod &amp; rifle</span>
+      </div>
+      <div class="v-body">
+        <p class="v-tag"><span>04</span>Outdoors</p>
+        <h3>Fisherman</h3>
+        <p class="v-role">Lifelong angler <span>Since childhood · Uzbekistan</span></p>
+        <p class="v-desc">I've had a rod in my hand since I was a kid, and I've caught every type of fish found in Uzbekistan. Shooting, camping by the water and long days on the lake are where I recharge.</p>
+        <dl class="v-stats">
+          <div><dd>All</dd><dt>fish types in Uzbekistan caught</dt></div>
+          <div><dd>Rod</dd><dt>fishing trips</dt></div>
+          <div><dd>Rifle</dd><dt>shooting</dt></div>
+          <div><dd>Tent</dd><dt>nights by the water</dt></div>
+        </dl>
+        <div class="v-strip">
+          <a href="assets/img/fishingnew.jpg" data-lightbox="Standing in the reeds with a rod"><img src="assets/img/sm/fishingnew.jpg" width="343" height="760" loading="lazy" alt="Alpamys standing in the reeds holding a fishing rod"></a>
+          <a href="assets/img/still-catch.jpg" data-lightbox="Casting on the lake"><img src="assets/img/sm/still-catch.jpg" width="1280" height="720" loading="lazy" alt="Alpamys casting a line from the shore of a calm lake"></a>
+          <a href="assets/img/fishing3.jpg" data-lightbox="Rod in hand among the trees"><img src="assets/img/sm/fishing3.jpg" width="1280" height="960" loading="lazy" alt="Alpamys smiling with a fishing rod among small trees"></a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ 03 EXPERIENCE ============ -->
+<section class="sec experience" id="experience" aria-labelledby="exp-title">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="kicker"><span>03</span> Experience &amp; leadership</p>
+      <h2 id="exp-title">The track record.</h2>
+      <p class="sec-sub">Government, climate, campus and creator work, from Tashkent to Ithaca.</p>
+    </header>
+
+    <div class="matrix">
+      <article class="cell cell-photo" data-reveal>
+        <a class="cell-img tall" href="assets/img/ministry1.jpg" data-lightbox="Ministry of Ecology building, Tashkent"><img src="assets/img/sm/ministry1.jpg" width="1200" height="1600" loading="lazy" alt="Ministry of Ecology building with its shield and tree emblem"></a>
+        <p class="cell-tag"><span>Government</span>Jul–Aug 2025</p>
+        <h3>Ministry of Ecology of Uzbekistan</h3>
+        <p class="cell-role">Policy &amp; Data Analysis Intern · Tashkent</p>
+        <ul>
+          <li>First high schooler in the analysis division, reviewing financial allocation for city planning</li>
+          <li>On-site environmental compliance reviews of private firms against set SDG goals</li>
+          <li>Reviewed funding, investment and service offers from firms in Turkey, China and France</li>
+        </ul>
+      </article>
+
+      <article class="cell" data-reveal>
+        <div class="cell-media">
+          <video class="loop-video" src="assets/video/eco-solar.mp4" poster="assets/img/sm/eco-solar-poster.jpg" width="960" height="540" muted loop playsinline preload="metadata" aria-label="Alpamys explaining rooftop solar panels"></video>
+        </div>
+        <p class="cell-tag"><span>Climate · Youth</span>May–Aug 2025</p>
+        <h3>Local Conference of Youth (LCOY) Uzbekistan</h3>
+        <p class="cell-role">Founder &amp; Head of Logistics</p>
+        <ul>
+          <li>Founded a national youth conference to draft the first National Youth Statement</li>
+          <li>Invited to present at UN COP29 so Uzbekistani youth are heard in global climate policy</li>
+        </ul>
+        <div class="cell-thumbs">
+          <a href="assets/img/new2.jpg" data-lightbox="On the Yashil Suhbat green talk show"><img src="assets/img/sm/new2.jpg" width="570" height="760" loading="lazy" alt="Alpamys in the Yashil Suhbat studio"></a>
+          <a href="assets/img/still-tent.jpg" data-lightbox="A lake in Karakalpakstan"><img src="assets/img/sm/still-tent.jpg" width="1280" height="720" loading="lazy" alt="A calm lake with reeds along the shore"></a>
+          <a href="assets/img/new3.jpg" data-lightbox="Speaking at a podium with Central Asian flags"><img src="assets/img/sm/new3.jpg" width="570" height="760" loading="lazy" alt="Alpamys at a podium in front of Central Asian flags"></a>
+        </div>
+        <dl class="cell-stats">
+          <div><dd>250</dd><dt>delegates</dt></div>
+          <div><dd>11</dd><dt>regions</dt></div>
+          <div><dd>$8K</dd><dt>travel budget</dt></div>
+        </dl>
+      </article>
+
+      <article class="cell" data-reveal>
+        <div class="cell-media">
+          <video class="loop-video" src="assets/video/lcoy-shirts.mp4" poster="assets/img/sm/lcoy-shirts-poster.jpg" width="960" height="540" muted loop playsinline preload="metadata" aria-label="Signed volunteer and Young Climate Champions T-shirts on a wall"></video>
+        </div>
+        <p class="cell-tag"><span>Climate</span>Jun 2024 – Jun 2025</p>
+        <h3>UNICEF</h3>
+        <p class="cell-role">Young Climate Champion of Uzbekistan · Tashkent</p>
+        <ul>
+          <li>Led environmental initiatives across the country, including climate hackathons, awareness campaigns and educational programs</li>
+        </ul>
+        <div class="cell-thumbs two">
+          <a href="assets/img/unicef.jpg" data-lightbox="UNICEF climate team selfie"><img src="assets/img/sm/unicef.jpg" width="1600" height="1063" loading="lazy" alt="A large group selfie with the UNICEF climate team"></a>
+          <a href="assets/img/unicef1.jpg" data-lightbox="UNICEF team by a fountain"><img src="assets/img/sm/unicef1.jpg" width="1600" height="1200" loading="lazy" alt="Team members standing in front of a fountain"></a>
+        </div>
+        <dl class="cell-stats">
+          <div><dd>10+</dd><dt>projects</dt></div>
+          <div><dd>2,000+</dd><dt>participants</dt></div>
+        </dl>
+      </article>
+
+      <article class="cell" data-reveal>
+        <p class="cell-tag"><span>Cornell</span>2026</p>
+        <h3>Cornell Hospitality Hackathon</h3>
+        <p class="cell-role">Team Global Solutions · Best Visual</p>
+        <ul>
+          <li>Built Eisen, a prototype that helps hotels decide which maintenance requests to tackle first by predicting which issues matter most to guests</li>
+        </ul>
+        <p class="chips"><span>Prototype</span><span>Pitch</span><span>Hospitality</span></p>
+      </article>
+
+      <article class="cell cell-skills" data-reveal>
+        <p class="cell-tag"><span>Toolkit</span>Skills</p>
+        <h3>Hands-on skills</h3>
+        <p class="chips"><span>3D printing</span><span>Video editing</span><span>P&amp;L management</span><span>Hardware prototyping</span><span>Fundraising</span><span>Event logistics</span></p>
+        <p class="mini-label">Languages</p>
+        <p class="langs">Karakalpak, Uzbek, Kazakh, Russian <em>(native)</em> · English <em>(fluent)</em></p>
+      </article>
+
+      <!-- Instagram -->
+      <article class="cell cell-ig" data-reveal>
+        <div class="ig-copy">
+          <p class="cell-tag"><span>Creator</span>Ongoing</p>
+          <h3>Instagram <a class="ig-handle" href="https://www.instagram.com/alpamis_maxmutov/" target="_blank" rel="noopener">@alpamis_maxmutov</a></h3>
+          <p class="ig-caption">I post my daily life in the USA and teach how to apply abroad for free.</p>
+          <dl class="ig-stats">
+            <div><dd><span data-count="10.6" data-dec="1">10.6</span>K</dd><dt>followers</dt></div>
+            <div><dd>Daily</dd><dt>life in the USA</dt></div>
+            <div><dd>Free</dd><dt>study-abroad advice</dt></div>
+          </dl>
+          <a class="btn btn-accent" href="https://www.instagram.com/alpamis_maxmutov/" target="_blank" rel="noopener">Follow on Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="ig-phone" aria-label="Screen recording style preview of the Instagram profile scrolling" role="img">
+          <div class="ig-screen"><img src="assets/img/ig-profile.jpg" width="750" height="1592" loading="lazy" alt=""></div>
+          <span class="ig-island" aria-hidden="true"></span>
+        </div>
+        <div class="ig-posts">
+          <a href="assets/img/ig-post-ny.jpg" data-lightbox="Instagram post: Karakalpak Language Day from New York"><img src="assets/img/ig-post-ny.jpg" width="248" height="330" loading="lazy" alt="Instagram post: celebrating Karakalpak Language Day in New York at night"></a>
+          <a href="assets/img/ig-post-bridge.jpg" data-lightbox="Instagram post: by the Golden Gate Bridge"><img src="assets/img/ig-post-bridge.jpg" width="248" height="330" loading="lazy" alt="Instagram post: Alpamys in a jacket with a Karakalpak emblem near the Golden Gate Bridge"></a>
+          <a href="assets/img/ig-post-hollywood.jpg" data-lightbox="Instagram post: the Hollywood sign"><img src="assets/img/ig-post-hollywood.jpg" width="248" height="330" loading="lazy" alt="Instagram post: looking at the Hollywood sign"></a>
+          <a href="assets/img/ig-post-nyc.jpg" data-lightbox="Instagram post: New York skyline"><img src="assets/img/ig-post-nyc.jpg" width="248" height="330" loading="lazy" alt="Instagram post: Alpamys in a Karakalpak robe with a friend by the New York skyline"></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 STORIES (videos) ============ -->
+<section class="sec stories" id="stories" aria-labelledby="stories-title">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="kicker"><span>04</span> On air, on stage, on camera</p>
+      <h2 id="stories-title">Telling the story out loud.</h2>
+    </header>
+    <div class="reel">
+      <figure class="clip r-cornell" data-reveal>
+        <video class="loop-video" src="assets/video/cornell-reaction.mp4" poster="assets/img/sm/cornell-reaction-poster.jpg" width="540" height="960" muted loop playsinline preload="metadata" aria-label="Alpamys reacting as he opens his Cornell admission decision"></video>
+        <figcaption><b>Decision day</b>The moment I opened my Cornell decision</figcaption>
+      </figure>
+      <figure class="clip r-zamon" data-reveal>
+        <video class="loop-video" src="assets/video/tv-zamon.mp4" poster="assets/img/sm/tv-zamon-poster.jpg" width="720" height="406" muted loop playsinline preload="metadata" aria-label="A ZAMON television news feature interviewing Alpamys"></video>
+        <figcaption><b>ZAMON news feature</b>“Mehnat ortidan kelgan katta natija”: a big result from hard work</figcaption>
+      </figure>
+      <figure class="clip r-stage" data-reveal>
+        <video class="loop-video" src="assets/video/interview2.mp4" poster="assets/img/sm/interview2-poster.jpg" width="464" height="848" muted loop playsinline preload="metadata" aria-label="Alpamys speaking into a microphone on stage"></video>
+        <figcaption><b>On stage</b>Presenting to an audience</figcaption>
+      </figure>
+      <figure class="clip r-tv" data-reveal>
+        <video class="loop-video" src="assets/video/interview1.mp4" poster="assets/img/sm/interview1-poster.jpg" width="640" height="352" muted loop playsinline preload="metadata" aria-label="Alpamys giving a television interview in a school classroom"></video>
+        <figcaption><b>Television interview</b>Speaking to a TV crew at school</figcaption>
+      </figure>
+      <figure class="clip r-heritage" data-reveal>
+        <video class="loop-video" src="assets/video/karakalpak-heritage.mp4" poster="assets/img/sm/karakalpak-heritage-poster.jpg" width="960" height="540" muted loop playsinline preload="metadata" aria-label="Alpamys in a Karakalpak robe beside a traditional Karakalpak dress"></video>
+        <figcaption><b>Karakalpak heritage</b>Next to traditional Karakalpak dress</figcaption>
+      </figure>
+      <figure class="clip r-robe" data-reveal>
+        <video class="loop-video" src="assets/video/story-robe.mp4" poster="assets/img/sm/story-robe-poster.jpg" width="960" height="540" muted loop playsinline preload="metadata" aria-label="Alpamys in an embroidered robe and skullcap talking to the camera"></video>
+        <figcaption><b>On camera</b>Telling my story in Karakalpak dress</figcaption>
+      </figure>
+      <figure class="clip r-walk" data-reveal>
+        <video class="loop-video" src="assets/video/corridor.mp4" poster="assets/img/sm/corridor-poster.jpg" width="352" height="640" muted loop playsinline preload="metadata" aria-label="Alpamys in a suit walking down a school corridor with colleagues"></video>
+        <figcaption><b>On the move</b>Down the hall</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 RECOGNITION ============ -->
+<section class="sec recognition" id="recognition" aria-labelledby="rec-title">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="kicker"><span>05</span> Recognition</p>
+      <h2 id="rec-title">Medals, podiums &amp; nominations.</h2>
+    </header>
+    <div class="rec-grid">
+      <ol class="awards">
+        <li data-reveal><span class="n">01</span><div><h3>Umid Uchqini National Youth Medal</h3><p>Awarded by the Prime Minister of Karakalpakstan for representing Uzbekistan at international meetings and forums</p></div><span class="badge hot">Medal</span></li>
+        <li data-reveal><span class="n">02</span><div><h3>AMC Math Olympiad</h3><p>Silver Medalist</p></div><span class="badge">Silver</span></li>
+        <li data-reveal><span class="n">03</span><div><h3>Yandex Road-Safety Hackathon</h3><p>2nd Place</p></div><span class="badge">2nd</span></li>
+        <li data-reveal><span class="n">04</span><div><h3>Climate Box National Startup Competition</h3><p>3rd Place</p></div><span class="badge">3rd</span></li>
+        <li data-reveal><span class="n">05</span><div><h3>Cornell Hospitality Hackathon 2026</h3><p>Best Visual, with team Global Solutions</p></div><span class="badge">Winner</span></li>
+        <li data-reveal><span class="n">06</span><div><h3>“Teatr bu ibrathonadur” National Theatre Competition</h3><p>Best Actor nomination</p></div><span class="badge">Nominee</span></li>
+        <li data-reveal><span class="n">07</span><div><h3>MCOP</h3><p>Best Negotiator nomination</p></div><span class="badge">Nominee</span></li>
+        <li data-reveal><span class="n">08</span><div><h3>UN COP29</h3><p>Invited to present on behalf of LCOY Uzbekistan</p></div><span class="badge">Invited</span></li>
+      </ol>
+      <div class="rec-photos" data-reveal>
+        <a class="shot-card" href="assets/img/new.jpg" data-lightbox="Wearing the medal in front of national flags"><img src="assets/img/sm/new.jpg" width="1060" height="1600" loading="lazy" alt="Alpamys wearing a medal in front of the flags of Uzbekistan and Karakalpakstan"><span>The medal</span></a>
+        <a class="shot-card" href="assets/img/fun3.jpg" data-lightbox="Certificates and medals"><img src="assets/img/sm/fun3.jpg" width="1280" height="960" loading="lazy" alt="Certificates and medals laid out on a table"><span>Certificates &amp; medals</span></a>      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 LIFE ============ -->
+<section class="sec life" id="life" aria-labelledby="life-title">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="kicker"><span>06</span> Off the clock</p>
+      <h2 id="life-title">More me.</h2>
+      <p class="sec-sub">I fish, lift, swim, hike and blog. My camera roll goes all the way back to Albastan, the kingdom I built in the corner of my room out of two blankets and a sofa pillow.</p>
+    </header>
+
+    <div class="life-grid" data-reveal>
+      <div class="life-video">
+        <video class="loop-video" src="assets/video/fish-river.mp4" poster="assets/img/sm/fish-river-poster.jpg" width="960" height="540" muted loop playsinline preload="metadata" aria-label="Alpamys in a Cornell T-shirt fishing at a river"></video>
+        <span class="v-live"><i aria-hidden="true"></i>Fishing, Cornell shirt on</span>
+      </div>
+      <a class="life-a" href="assets/img/fishing1.jpg" data-lightbox="Holding up a catch with a long rod"><img src="assets/img/sm/fishing1.jpg" width="1200" height="1600" loading="lazy" alt="Alpamys holding up a fish next to a long orange rod in a green field"></a>
+      <a class="life-b" href="assets/img/fishing2.jpg" data-lightbox="Fishing as a kid"><img src="assets/img/sm/fishing2.jpg" width="1200" height="1600" loading="lazy" alt="Young Alpamys carrying a fish and a rod down a dirt road"></a>
+      <a class="life-c" href="assets/img/still-gorge.jpg" data-lightbox="Gorges and mountains"><img src="assets/img/sm/still-gorge.jpg" width="1280" height="720" loading="lazy" alt="A rocky gorge with a waterfall beside a mountain meadow"></a>
+      <div class="life-note">
+        <p class="mini-label">Interests</p>
+        <p class="chips"><span>Fishing</span><span>Shooting</span><span>Weightlifting</span><span>Swimming</span><span>Hiking</span><span>Blogging</span><span>Agricultural entrepreneurship</span></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="roll" data-reveal>
+    <div class="roll-head wrap">
+      <p class="mini-label">Camera roll</p>
+      <button class="roll-toggle" type="button" aria-pressed="false">Pause</button>
+    </div>
+    <div class="roll-track">
+      <div class="roll-set">
+        <a class="roll-card" href="assets/img/fun1.jpg" data-lightbox="Central Asian Forum"><img src="assets/img/sm/fun1.jpg" width="960" height="1280" loading="lazy" alt="Alpamys in a suit inside a Central Asian Forum photo frame"></a>
+        <a class="roll-card" href="assets/img/fun2.jpg" data-lightbox="Handshake in front of national flags"><img src="assets/img/sm/fun2.jpg" width="960" height="1280" loading="lazy" alt="Alpamys shaking hands with an official in front of national flags"></a>
+        <a class="roll-card" href="assets/img/new5.jpg" data-lightbox="In a council chamber"><img src="assets/img/sm/new5.jpg" width="1600" height="1100" loading="lazy" alt="Alpamys seated in a wood-paneled council chamber"></a>
+        <a class="roll-card" href="assets/img/fun11.jpg" data-lightbox="Speaking at a panel table"><img src="assets/img/sm/fun11.jpg" width="1200" height="1600" loading="lazy" alt="Alpamys speaking into a microphone at a panel table"></a>
+        <a class="roll-card" href="assets/img/new6.jpg" data-lightbox="Performing on stage"><img src="assets/img/sm/new6.jpg" width="1600" height="1065" loading="lazy" alt="Alpamys performing on a stage with a purple backdrop"></a>
+        <a class="roll-card" href="assets/img/new7.jpg" data-lightbox="With cadets in uniform"><img src="assets/img/sm/new7.jpg" width="1200" height="1600" loading="lazy" alt="A group of cadets in uniform and blue berets"></a>
+        <a class="roll-card" href="assets/img/fun6.jpg" data-lightbox="New Year, 2014"><img src="assets/img/sm/fun6.jpg" width="846" height="1280" loading="lazy" alt="Young Alpamys in a white suit and bow tie at a 2014 New Year photo"></a>
+        <a class="roll-card" href="assets/img/fun7.jpg" data-lightbox="Childhood, in the park"><img src="assets/img/sm/fun7.jpg" width="848" height="1280" loading="lazy" alt="Young Alpamys in a blue camouflage outfit in a park"></a>
+        <a class="roll-card" href="assets/img/fun112.jpg" data-lightbox="Childhood, at the zoo"><img src="assets/img/sm/fun112.jpg" width="343" height="760" loading="lazy" alt="An old photo of young Alpamys beside a goat enclosure"></a>
+        <a class="roll-card" href="assets/img/fun8.jpg" data-lightbox="Childhood, next to a peacock"><img src="assets/img/sm/fun8.jpg" width="1600" height="1072" loading="lazy" alt="Young Alpamys in a white shirt next to a peacock enclosure"></a>
+        <a class="roll-card" href="assets/img/fun9.jpg" data-lightbox="Childhood, waving"><img src="assets/img/sm/fun9.jpg" width="866" height="1280" loading="lazy" alt="Young Alpamys in a cap waving on a paved square"></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 CONTACT ============ -->
+<section class="sec contact" id="contact" aria-labelledby="contact-title">
+  <div class="contact-glow" aria-hidden="true"></div>
+  <div class="wrap contact-inner" data-reveal>
+    <p class="kicker center"><span>07</span> First contact</p>
+    <h2 id="contact-title">Let's build<br>something <em>together.</em></h2>
+    <p class="contact-sub">Open to internships in agtech startups and management consulting. Email is the fastest way to reach me.</p>
+    <div class="contact-actions">
+      <a class="btn btn-accent btn-lg" href="mailto:am3596@cornell.edu">am3596@cornell.edu <span aria-hidden="true">↗</span></a>
+      <button class="btn btn-ghost btn-lg copy-email" type="button" data-email="am3596@cornell.edu">Copy email</button>
+    </div>
+    <p class="copy-status" role="status" aria-live="polite"></p>
+    <ul class="contact-links">
+      <li><a href="https://www.linkedin.com/in/alpamys-makhmutov/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v5.45h-4v-4.83c0-1.15-.02-2.63-1.6-2.63-1.6 0-1.85 1.25-1.85 2.55v4.91h-3.95v-11Z"/></svg>LinkedIn</a></li>
+      <li><a href="https://www.instagram.com/alpamis_maxmutov/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>Instagram</a></li>
+      <li><a href="Resume.pdf" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/></svg>Resume (PDF)</a></li>
+      <li><span><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Ithaca, NY · Nukus, Qaraqalpaqstan</span></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="orn-line" aria-hidden="true"></div>
+  <div class="wrap foot-inner">
+    <p>© 2026 Alpamys Makhmutov</p>
+    <p class="foot-mid">Rooted in Qaraqalpaqstan · Studying in Ithaca</p>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </div>
+</footer>
+
+<dialog class="lightbox" aria-label="Photo viewer">
+  <form method="dialog"><button class="lb-close" type="submit" aria-label="Close photo">Close ✕</button></form>
+  <img alt="">
+  <p class="lb-cap"></p>
+</dialog>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

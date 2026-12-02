@@ -1,0 +1,13 @@
+# Raw source media: the site uses the optimized copies in assets/
+/*.mp4
+/*.jpg
+/*.jpeg
+/*.png
+/*.webp
+/fun8
+/quail1
+
+# Local-only
+/_old/
+/.claude/
+.DS_Store
